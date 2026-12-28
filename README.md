@@ -12,7 +12,7 @@ While I was a student at Harvard, I spent significant time in the Harry Elkins W
 
 *I found this photo on Google. It is not mine and is [not covered by this repo's license](#license).*
 
-Every now and then a book would catch my eye, and I would attempt to read it at a later date. Unfortunately, there were times when I was missing knowledge the book expected me to have before I could adequately learn the material.
+Every now and then a textbook would catch my eye, and I would attempt to read it at a later date. Unfortunately, there were times when I was missing knowledge the textbook expected me to have before I could adequately learn the material.
 
 This led me to **Vibe Learning**.
 
