@@ -63,4 +63,4 @@ Based on the mistake you just caught, give me a 2-minute lesson on that specific
 
 ## License
 
-[MIT](LICENSE)
+© 2026 Connor. Licensed under [CC BY 4.0](LICENSE). You can share and adapt this as long as you give credit.
