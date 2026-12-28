@@ -15,7 +15,7 @@ This led me to **Vibe Learning**.
 ## How It Works
 
 1. **Connect a document camera.** Attach it to your computer and link it to your favorite AI.
-2. **Scan the cover.** Show the AI the cover of the book or textbook you want to learn from. More often than not, the book has already made its way into the model's training data. In some cases, print copies were [bought, cut apart, scanned, and thrown away](https://arstechnica.com/ai/2025/06/anthropic-destroyed-millions-of-print-books-to-build-its-ai-models/) to get it there.
+2. **Scan the cover.** Show the AI the cover of the book or textbook you want to learn from. Most books I have come across have already made their way into the model's training data. In some cases, print copies were [bought, cut apart, scanned, and thrown away](https://arstechnica.com/ai/2025/06/anthropic-destroyed-millions-of-print-books-to-build-its-ai-models/) to get them there.
 3. **Grab paper and a pen or pencil.** Work through the material by hand, under the camera.
 4. **Have the AI correct your work.** Ask it to show you what you did wrong and teach you how to fix it.
 5. **Repeat.** Eventually, you will have learned a new skill.
