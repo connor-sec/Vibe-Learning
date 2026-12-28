@@ -8,6 +8,8 @@ Point a document camera at your book, link it to your favorite AI (ChatGPT, Clau
 
 While I was a student at Harvard, I spent significant time in the Harry Elkins Widener Memorial Library, commonly referred to as the [Widener Library](https://library.harvard.edu/libraries/widener/about).
 
+[Placeholder]
+
 Every now and then a book would catch my eye, and I would attempt to read it at a later date. Unfortunately, there were times when I was missing knowledge the book expected me to have before I could adequately learn the material.
 
 This led me to **Vibe Learning**.
