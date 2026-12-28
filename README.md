@@ -10,6 +10,8 @@ While I was a student at Harvard, I spent significant time in the Harry Elkins W
 
 ![Widener Library reading room with long wooden study tables, brass banker's lamps, bookshelves, and a coffered teal-and-cream vaulted ceiling](images/widener-library-reading-room.jpg)
 
+*I found this photo on Google. It is not mine and is [not covered by this repo's license](#license).*
+
 Every now and then a book would catch my eye, and I would attempt to read it at a later date. Unfortunately, there were times when I was missing knowledge the book expected me to have before I could adequately learn the material.
 
 This led me to **Vibe Learning**.
@@ -109,3 +111,5 @@ Based on the mistake you just caught, give me a 2-minute lesson on that specific
 ## License
 
 © 2026 Connor. Licensed under [CC BY 4.0](LICENSE). You can share and adapt this as long as you give credit.
+
+**The library photo is not included in this license.** I found `images/widener-library-reading-room.jpg` on Google, and its rights belong to its owner. If it's yours and you want it removed or credited, please [open an issue](https://github.com/connor-sec/Vibe-Learning/issues) and I'll take care of it.
